@@ -1,1 +1,5 @@
-This is the source code to Jon Barron's public academic website: https://jonbarron.info/. Feel free to clone this code for your own personal use.
+# Wanjie Feng · Academic website
+
+[Visit the site](https://wanjie-feng.github.io/)
+
+The English research profile, selected publications and software links are in index.html. The page uses inline CSS and SVG with no build dependencies. GitHub Pages publishes the root of master.
